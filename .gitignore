@@ -17,3 +17,5 @@ demo-workspaces/
 .coverage
 htmlcov/
 .DS_Store
+
+/docs/specs/
