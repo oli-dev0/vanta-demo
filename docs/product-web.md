@@ -31,7 +31,7 @@ Private state and admin responses use `no-store`/private cache behavior and `X-R
 ## Acceptance status
 
 - Implemented and covered by focused Django tests: session-bound start, capacity/rate-limit/error states, workspace isolation, reset, expiry, seed mismatch, missing-file fail-closed behavior, admin allowlist, protected synthetic user, preference reset marker, robots/sitemap behavior, health/readiness, deterministic seed, form limits, and cleanup.
-- Implemented in templates and CSS but not covered by a Playwright spec in this repository: visual responsive behavior, keyboard interaction, theme controls, and browser busy-state behavior.
+- Implemented in templates and CSS but verified manually rather than by automated tests: visual responsive behavior, keyboard interaction, theme controls, and browser busy-state behavior.
 
 ## Intentional differences from the product spec
 
