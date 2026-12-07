@@ -85,6 +85,7 @@ jobs:
             --silent \
             --show-error \
             --location \
+            --request POST \
             --output /dev/null \
             --header "Authorization: Bearer $COOLIFY_API_TOKEN" \
             "$COOLIFY_DEPLOY_URL"
